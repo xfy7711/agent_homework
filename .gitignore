@@ -6,6 +6,5 @@ venv/
 chroma_db/
 outputs/
 models/
-screenshots/
 *.zip
 .DS_Store
