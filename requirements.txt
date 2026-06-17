@@ -1,0 +1,6 @@
+torch
+transformers==4.45.2
+accelerate
+sentencepiece
+modelscope
+protobuf<4.24
